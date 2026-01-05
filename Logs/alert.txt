@@ -1,0 +1,114 @@
+[**] [1:469:3] ICMP PING NMAP [**]
+[Classification: Attempted Information Leak] [Priority: 2]
+01/04-20:37:40.755850 192.168.100.10 -> 10.0.10.10
+ICMP TTL:52 TOS:0x0 ID:17212 IpLen:20 DgmLen:28
+Type:8  Code:0  ID:30730   Seq:0  ECHO
+[Xref => http://www.whitehats.com/info/IDS162]
+
+[**] [1:469:3] ICMP PING NMAP [**]
+[Classification: Attempted Information Leak] [Priority: 2]
+01/04-20:43:14.766310 192.168.100.10 -> 10.0.10.10
+ICMP TTL:40 TOS:0x0 ID:25888 IpLen:20 DgmLen:28
+Type:8  Code:0  ID:51596   Seq:0  ECHO
+[Xref => http://www.whitehats.com/info/IDS162]
+
+[**] [1:469:3] ICMP PING NMAP [**]
+[Classification: Attempted Information Leak] [Priority: 2]
+01/04-21:01:22.455059 192.168.100.10 -> 10.0.10.10
+ICMP TTL:48 TOS:0x0 ID:47478 IpLen:20 DgmLen:28
+Type:8  Code:0  ID:44390   Seq:0  ECHO
+[Xref => http://www.whitehats.com/info/IDS162]
+
+[**] [1:1000002:5] [CUSTOM] SSH BRUTE FORCE DETECTED [**]
+[Priority: 0]
+01/04-21:04:41.240472 192.168.100.10:60890 -> 192.168.100.1:22
+TCP TTL:64 TOS:0x10 ID:57081 IpLen:20 DgmLen:60 DF
+******S* Seq: 0x5359698F  Ack: 0x0  Win: 0xA564  TcpLen: 40
+TCP Options (5) => MSS: 1460 SackOK TS: 2676074132 0 NOP WS: 9
+
+[**] [1:1000002:5] [CUSTOM] SSH BRUTE FORCE DETECTED [**]
+[Priority: 0]
+01/04-21:04:42.246499 192.168.100.10:60906 -> 192.168.100.1:22
+TCP TTL:64 TOS:0x10 ID:64534 IpLen:20 DgmLen:60 DF
+******S* Seq: 0xCA079F0F  Ack: 0x0  Win: 0xA564  TcpLen: 40
+TCP Options (5) => MSS: 1460 SackOK TS: 2676075138 0 NOP WS: 9
+
+[**] [1:1000002:5] [CUSTOM] SSH BRUTE FORCE DETECTED [**]
+[Priority: 0]
+01/04-21:04:43.252603 192.168.100.10:60922 -> 192.168.100.1:22
+TCP TTL:64 TOS:0x10 ID:52889 IpLen:20 DgmLen:60 DF
+******S* Seq: 0x4C6B2599  Ack: 0x0  Win: 0xA564  TcpLen: 40
+TCP Options (5) => MSS: 1460 SackOK TS: 2676076144 0 NOP WS: 9
+
+[**] [1:527:8] BAD-TRAFFIC same SRC/DST [**]
+[Classification: Potentially Bad Traffic] [Priority: 2]
+01/04-21:22:24.660460 :: -> ff02::16
+IPV6-ICMP TTL:1 TOS:0x0 ID:256 IpLen:40 DgmLen:76
+[Xref => http://www.cert.org/advisories/CA-1997-28.html][Xref => http://cve.mitre.org/cgi-bin/cvename.>
+
+[**] [1:469:3] ICMP PING NMAP [**]
+[Classification: Attempted Information Leak] [Priority: 2]
+01/04-21:36:37.731914 192.168.100.10 -> 10.0.10.10
+ICMP TTL:38 TOS:0x0 ID:21044 IpLen:20 DgmLen:28
+Type:8  Code:0  ID:18349   Seq:0  ECHO
+[Xref => http://www.whitehats.com/info/IDS162]
+
+[**] [1:527:8] BAD-TRAFFIC same SRC/DST [**]
+[Classification: Potentially Bad Traffic] [Priority: 2]
+01/04-21:43:10.580562 :: -> ff02::16
+IPV6-ICMP TTL:1 TOS:0x0 ID:256 IpLen:40 DgmLen:76
+[Xref => http://www.cert.org/advisories/CA-1997-28.html][Xref => http://cve.mitre.org/cgi-bin/cvename.>
+
+[**] [1:469:3] ICMP PING NMAP [**]
+[Classification: Attempted Information Leak] [Priority: 2]
+01/04-21:43:54.775988 192.168.100.10 -> 10.0.10.10
+ICMP TTL:44 TOS:0x0 ID:61904 IpLen:20 DgmLen:28
+Type:8  Code:0  ID:9419   Seq:0  ECHO
+[Xref => http://www.whitehats.com/info/IDS162]
+
+[**] [1:469:3] ICMP PING NMAP [**]
+[Classification: Attempted Information Leak] [Priority: 2]
+01/04-21:44:26.717487 192.168.100.10 -> 10.0.10.10
+ICMP TTL:39 TOS:0x0 ID:18496 IpLen:20 DgmLen:28
+Type:8  Code:0  ID:131   Seq:0  ECHO
+[Xref => http://www.whitehats.com/info/IDS162]
+
+[**] [1:527:8] BAD-TRAFFIC same SRC/DST [**]
+[Classification: Potentially Bad Traffic] [Priority: 2]
+01/04-21:51:19.060590 :: -> ff02::16
+IPV6-ICMP TTL:1 TOS:0x0 ID:256 IpLen:40 DgmLen:76
+[Xref => http://www.cert.org/advisories/CA-1997-28.html][Xref => http://cve.mitre.org/cgi-bin/cvename.>
+
+[**] [1:469:3] ICMP PING NMAP [**]
+[Classification: Attempted Information Leak] [Priority: 2]
+01/04-21:51:42.755110 192.168.100.10 -> 10.0.10.10
+ICMP TTL:43 TOS:0x0 ID:26405 IpLen:20 DgmLen:28
+Type:8  Code:0  ID:13882   Seq:0  ECHO
+[Xref => http://www.whitehats.com/info/IDS162]
+
+[**] [1:469:3] ICMP PING NMAP [**]
+[Classification: Attempted Information Leak] [Priority: 2]
+01/04-22:41:15.922923 192.168.100.10 -> 10.0.10.10
+ICMP TTL:56 TOS:0x0 ID:34360 IpLen:20 DgmLen:28
+Type:8  Code:0  ID:62694   Seq:0  ECHO
+[Xref => http://www.whitehats.com/info/IDS162]
+
+[**] [1:469:3] ICMP PING NMAP [**]
+[Classification: Attempted Information Leak] [Priority: 2]
+01/04-22:45:10.293396 192.168.100.10 -> 10.0.10.10
+ICMP TTL:57 TOS:0x0 ID:56788 IpLen:20 DgmLen:28
+Type:8  Code:0  ID:48449   Seq:0  ECHO
+[Xref => http://www.whitehats.com/info/IDS162]
+
+[**] [1:527:8] BAD-TRAFFIC same SRC/DST [**]
+[Classification: Potentially Bad Traffic] [Priority: 2]
+01/04-22:47:58.100530 :: -> ff02::16
+IPV6-ICMP TTL:1 TOS:0x0 ID:256 IpLen:40 DgmLen:76
+[Xref => http://www.cert.org/advisories/CA-1997-28.html][Xref => http://cve.mitre.org/cgi-bin/cvename.>
+
+[**] [1:469:3] ICMP PING NMAP [**]
+[Classification: Attempted Information Leak] [Priority: 2]
+01/04-22:48:14.717846 192.168.100.10 -> 10.0.10.10
+ICMP TTL:43 TOS:0x0 ID:21383 IpLen:20 DgmLen:28
+Type:8  Code:0  ID:24519   Seq:0  ECHO
+[Xref => http://www.whitehats.com/info/IDS162]

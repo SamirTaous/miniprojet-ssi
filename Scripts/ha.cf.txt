@@ -1,0 +1,12 @@
+# Définition des interfaces de communication (LAN)
+bcast fw-eth2
+
+# Temps d'attente
+keepalive 2
+deadtime 30
+warntime 10
+initdead 60
+
+# Nœuds du cluster
+node fw
+node h_admin
